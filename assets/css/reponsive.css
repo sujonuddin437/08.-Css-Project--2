@@ -1,0 +1,47 @@
+@media (max-width: 576px) {
+    #nav .row span {
+        text-align: left;
+        
+    }
+    #nav .container{
+        width: 100%;
+        
+    }
+    #nav .menu, #nav .sign_up{
+        display: none;
+        
+    }
+    #nav .row span{
+        display: block;
+    }
+     /* ========================== HERO ======================== */
+    #hero .content, #hero .img{
+        width: 100%;
+    }
+    #nav{
+         box-shadow: rgba(0, 0, 0, 0.789) 1.95px 1.95px 2.6px;
+         padding: 20px;
+    }
+    #hero {
+        padding: 30px;
+    }
+    #hero .img{
+        text-align: center;
+    }
+    #hero .content  h2{
+        font-size:  22px;
+    }
+    #hero .content p{
+        font-size: 10px;
+    }
+    #hero .img{
+       text-align: center;
+    }
+    #hero .img img{
+        width: 80%;
+    }
+    #hero .dots {
+        visibility: hidden;
+    }
+
+}
